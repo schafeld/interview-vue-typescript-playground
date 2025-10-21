@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import HelloWorld from './components/HelloWorld.vue'
+import AddToCartButton from './components/AddToCartButton.vue';
 
 </script>
 
@@ -7,6 +8,10 @@ import HelloWorld from './components/HelloWorld.vue'
   <div>
     <h1>Vue 3 + TypeScript</h1>
     <HelloWorld />
+  </div>
+
+  <div class="test-area">
+    <AddToCartButton />
   </div>
 </template>
 
