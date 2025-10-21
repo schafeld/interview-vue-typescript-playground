@@ -54,31 +54,19 @@ npm run preview
 
 ## Exercise in this Branch
 
-Suggested by [Perplexity](https://www.perplexity.ai/search/how-might-a-coding-challenge-2-gAtY_j0XQOC7qytu97tcPQ)
+Suggested by [Gemini](https://gemini.google.com/app/93b4c8c31996ad31)
 
-Task 1 (Frontend: Vue 3 + TypeScript)
-Estimated time: 15 minutes
+Coding Challenge: Instrumented Component with A/B Test Logic
+Time Limit: 25 Minutes (5 minutes for setup/reading, 15 minutes for coding, 5 minutes for review/explanation)
 
-Implement a Vue 3 component called `ProductBanner.vue` that:
+The Scenario
+You are working on a product page that uses a new Vue.js component for displaying an "Add to Cart" button. You've been tasked with two things:
 
-- Accepts two props:
+Instrumenting a click event on the button with an analytics tracker.
 
-  - `variant` (string — e.g., "A" or "B")
+Implementing simple logic to decide which version of the button is shown for an A/B test.
 
-  - `productId` (number)
+The Setup (Provided Code)
+You are given a minimal Vue 3 component written in TypeScript ...
 
-- Displays a banner text like:
-  `"You are seeing product variant A"`
-
-- When the user clicks the banner, it should:
-
-  - Log the click event to the console
-
-  - Call a provided tracking utility to send the event
-
-```ts
-trackEvent('banner_click', { variant, productId })
-````
-
-Bonus (if time allows):
-Implement A/B variant rendering by conditionally showing different texts based on the variant.
+(see first commit or Gemini task description)
