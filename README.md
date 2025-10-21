@@ -54,31 +54,6 @@ npm run preview
 
 ## Exercise in this Branch
 
-Suggested by [Perplexity](https://www.perplexity.ai/search/how-might-a-coding-challenge-2-gAtY_j0XQOC7qytu97tcPQ)
+Suggested by [ ]( )
 
-Task 1 (Frontend: Vue 3 + TypeScript)
-Estimated time: 15 minutes
-
-Implement a Vue 3 component called `ProductBanner.vue` that:
-
-- Accepts two props:
-
-  - `variant` (string — e.g., "A" or "B")
-
-  - `productId` (number)
-
-- Displays a banner text like:
-  `"You are seeing product variant A"`
-
-- When the user clicks the banner, it should:
-
-  - Log the click event to the console
-
-  - Call a provided tracking utility to send the event
-
-```ts
-trackEvent('banner_click', { variant, productId })
-````
-
-Bonus (if time allows):
-Implement A/B variant rendering by conditionally showing different texts based on the variant.
+Task ...
