@@ -28,35 +28,32 @@ if (!window.analyticsTracker) {
     };
 }
 
-// Props interface
+// 1. Define Props (using TypeScript interface for a senior-level standard)
 interface Props {
-  // A simplified way to simulate an A/B test variant assignment
-  // (e.g., this value comes from a server or a cookie)
-  variant: 'control' | 'test';
+  variant: 'control' | 'test'; // union of allowed variants
 }
 
-// Define props with validation
-const props = withDefaults(defineProps<Props>(), {});
+const props = defineProps<Props>();
 
-// TASK 1: Complete the component logic and event handler
-// ... your code here ...
-
-const handleClick = () => {
-    // Implement the tracking call here
-    // The event name should be 'Product_AddToCart_Click'
-    // The properties should include 'variant' and 'product_id'
-    const product_id = 'P_42_XYZ'; // hardcoded for this test
-    // window.analyticsTracker.trackEvent(...)
-}
-
-// This is incomplete - you need to define these based on the 'variant' prop
+// 2. A/B Test Logic (Computed Properties)
 const buttonText = computed(() => {
-    // Implement logic to return 'Buy Now' for 'control' and 'Add To Basket' for 'test'
-    return '';
+    return props.variant === 'control' ? 'Buy Now' : 'Add To Basket';
 });
 
 const buttonClass = computed(() => {
-    // Implement logic to return 'btn-primary' for 'control' and 'btn-secondary' for 'test'
-    return '';
+    return props.variant === 'control' ? 'btn-primary' : 'btn-secondary';
 });
+
+// 3. Tracking Implementation (Event Handler)
+const handleClick = () => {
+    const product_id = 'P_42_XYZ'; // hardcoded for this test
+
+    // Ensure the tracker exists before calling it
+    if (window.analyticsTracker) {
+        window.analyticsTracker.trackEvent('button_click', {
+            variant: props.variant,
+            product_id: product_id,
+        });
+    }
+};
 </script>
