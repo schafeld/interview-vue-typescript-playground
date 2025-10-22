@@ -38,7 +38,7 @@ npm run preview
 
 ## Project Structure
 
-```
+```bash
 .
 ├── src/
 │   ├── components/
@@ -54,6 +54,20 @@ npm run preview
 
 ## Exercise in this Branch
 
-Suggested by [ ]( )
+Suggested by [Perplexity](https://claude.ai/chat/34d52765-7617-4bf7-979d-0d5fa5f91a15)
 
-Task ...
+First two AI answers were rubbish. See last answer and code sidebar for actual challenge.
+
+```js
+/**
+ * CODING CHALLENGE: Event Tracker Composable
+ * Time: 20 minutes
+ * 
+ * Create a Vue 3 composable that tracks analytics events with:
+ * 1. Type-safe event tracking
+ * 2. Simple queue that auto-flushes at batch size
+ * 3. Basic validation
+ */
+```
+
+FUCK AI – "Expected Solution - ~50 lines of code (achievable in 10-15 min for a senior dev)" -- who does that in reality?

@@ -1,0 +1,42 @@
+// ============================================
+// STARTER CODE (Give to candidate)
+// ============================================
+
+import { ref } from 'vue';
+
+type PageViewEvent = {
+  type: 'page_view';
+  url: string;
+  title: string;
+  timestamp: number;
+};
+
+type ButtonClickEvent = {
+  type: 'button_click';
+  buttonId: string;
+  buttonText: string;
+  timestamp: number;
+};
+
+type TrackingEvent = PageViewEvent | ButtonClickEvent;
+
+export function useEventTracker() {
+  const queue = ref<TrackingEvent[]>([]);
+
+  const track = (event: Omit<TrackingEvent, 'timestamp'>) => {
+    // TODO: Add timestamp
+    // TODO: Validate event
+    // TODO: Add to queue
+    // TODO: Auto-flush if queue size >= 3
+  };
+
+  const flush = () => {
+    // TODO: Send events and clear queue
+  };
+
+  return {
+    track,
+    flush,
+    queueSize: queue
+  };
+}
