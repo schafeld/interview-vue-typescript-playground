@@ -1,10 +1,18 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
+interface Props {
+  onTrackButton?: () => void
+}
+
+const props = defineProps<Props>()
+
 const count = ref(0)
 
 const increment = () => {
   count.value++
+  // Call the tracking function if provided
+  props.onTrackButton?.()
 }
 </script>
 
